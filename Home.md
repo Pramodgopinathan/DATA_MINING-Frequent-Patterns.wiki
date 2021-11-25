@@ -23,4 +23,5 @@ Support = freq(A,B) / N
 How offend the items A and B occur together, like if person bought A and B but not C then we can rule out
 </p>Confidence = freq(A,B) / freq(A)
 
-
+# How does it work?
+![](https://github.com/Pramodgopinathan/DATA_MINING-Frequent-Patterns/blob/d07e8f55e17ec0d53d44949194bc7c1447a40007/Apriori%20Alogrithm.png)
