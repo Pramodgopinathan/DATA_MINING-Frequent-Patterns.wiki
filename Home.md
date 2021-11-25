@@ -6,9 +6,20 @@ It help us to understand the relationships among data. By identifying frequent p
 
 # Market Basket Analysis:
 Market Basket Analysis is one the key techniques used by large retailers to uncover associations between items. 
-<p>Example (Bread also tend to buy Butter) </p> <p> (Laptops also tend to buy bag) </p>
+Example:
+<p>(Bread also tend to buy Butter) </p> <p> (Laptops also tend to buy bag) </p>
 
 Association Rule Mining:
 A (IF) -> B (THEN)
+
+# There are three type of matrices which help to measure the association algorithm
+<p>1. Support 
+Is the frequency of the items brought 
+Filter out the items which are not frequent bought.
+</p> Support = freq(A,B) / N
+<p>
+2. Confidence
+How offend the items A and B occur together, like if person bought A and B but not C then we can rule out
+</p>Confidence = freq(A,B) / freq(A)
 
 
