@@ -6,7 +6,7 @@ It help us to understand the relationships among data. By identifying frequent p
 
 # Market Basket Analysis:
 Market Basket Analysis is one the key techniques used by large retailers to uncover associations between items. 
-Example (Bread also tend to buy Butter) (Laptops also tend to buy bag)
+<p>Example (Bread also tend to buy Butter) </p> <p> (Laptops also tend to buy bag) </p>
 
 Association Rule Mining:
 A (IF) -> B (THEN)
