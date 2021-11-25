@@ -16,7 +16,7 @@ A (IF) -> B (THEN)
 <p>
 1. Support 
 Is the frequency of the items brought, Filter out the items which are not frequent bought.
-</p>Support = freq(A,B) / N
+Support = freq(A,B) / N
 
 <p>
 2. Confidence
